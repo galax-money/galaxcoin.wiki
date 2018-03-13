@@ -4,7 +4,7 @@ Step 1 : install the following tools as root
 `apt-get install screen git cmake libboost1.55-all-dev g++ gcc-4.9`
 
 Step 2 : download git-repository  
-	`git clone https://github.com/B4dT0bi/galaxcoin.git`
+	`git clone https://github.com/galax-money/galaxcoin.git`
 
 Step 3 : create build folder and execute cmake  
     `cd galaxcoin && mkdir build && cd build && cmake ..`
